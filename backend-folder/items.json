@@ -1,0 +1,262 @@
+{
+  "items": [
+    [
+      {
+    "id": "001",
+    "image": "images/1.jpg",
+    "company": "Nike",
+    "item_name": "Air Max 270",
+    "original_price": 7500,
+    "current_price": 6450,
+    "discount_percentage": 14,
+    "return_period": 15,
+    "delivery_date": "05 Aug 2025",
+    "rating": { "stars": 4.7, "count": 3200 }
+  },
+  {
+    "id": "002",
+    "image": "images/2.jpg",
+    "company": "Adidas",
+    "item_name": "Ultraboost Light",
+    "original_price": 9500,
+    "current_price": 8075,
+    "discount_percentage": 15,
+    "return_period": 10,
+    "delivery_date": "06 Aug 2025",
+    "rating": { "stars": 4.6, "count": 4100 }
+  },
+  {
+    "id": "003",
+    "image": "images/3.jpg",
+    "company": "Puma",
+    "item_name": "RS-X Efekt",
+    "original_price": 7200,
+    "current_price": 5760,
+    "discount_percentage": 20,
+    "return_period": 7,
+    "delivery_date": "07 Aug 2025",
+    "rating": { "stars": 4.5, "count": 2800 }
+  },
+  {
+    "id": "004",
+    "image": "images/4.jpg",
+    "company": "Skechers",
+    "item_name": "Go Walk Flex",
+    "original_price": 5800,
+    "current_price": 4640,
+    "discount_percentage": 20,
+    "return_period": 10,
+    "delivery_date": "08 Aug 2025",
+    "rating": { "stars": 4.3, "count": 1900 }
+  },
+  {
+    "id": "005",
+    "image": "images/5.jpg",
+    "company": "Reebok",
+    "item_name": "Zig Dynamica 4",
+    "original_price": 6400,
+    "current_price": 5120,
+    "discount_percentage": 20,
+    "return_period": 12,
+    "delivery_date": "09 Aug 2025",
+    "rating": { "stars": 4.4, "count": 2400 }
+  },
+  {
+    "id": "006",
+    "image": "images/6.jpg",
+    "company": "Under Armour",
+    "item_name": "Charged Assert 9",
+    "original_price": 6700,
+    "current_price": 5360,
+    "discount_percentage": 20,
+    "return_period": 14,
+    "delivery_date": "10 Aug 2025",
+    "rating": { "stars": 4.6, "count": 3100 }
+  },
+  {
+    "id": "007",
+    "image": "images/7.jpg",
+    "company": "Fila",
+    "item_name": "Ray Tracer",
+    "original_price": 5900,
+    "current_price": 4720,
+    "discount_percentage": 20,
+    "return_period": 10,
+    "delivery_date": "11 Aug 2025",
+    "rating": { "stars": 4.2, "count": 1800 }
+  },
+  {
+    "id": "008",
+    "image": "images/8.jpg",
+    "company": "Converse",
+    "item_name": "Chuck Taylor",
+    "original_price": 5300,
+    "current_price": 4770,
+    "discount_percentage": 10,
+    "return_period": 7,
+    "delivery_date": "12 Aug 2025",
+    "rating": { "stars": 4.5, "count": 3300 }
+  },
+  {
+    "id": "009",
+    "image": "images/9.jpg",
+    "company": "New Balance",
+    "item_name": "Fresh  Arishi v4",
+    "original_price": 6100,
+    "current_price": 4880,
+    "discount_percentage": 20,
+    "return_period": 15,
+    "delivery_date": "13 Aug 2025",
+    "rating": { "stars": 4.3, "count": 2100 }
+  },
+  {
+    "id": "010",
+    "image": "images/10.jpg",
+    "company": "Bata",
+    "item_name": "Power Walking ",
+    "original_price": 4000,
+    "current_price": 3200,
+    "discount_percentage": 20,
+    "return_period": 14,
+    "delivery_date": "14 Aug 2025",
+    "rating": { "stars": 4.1, "count": 2900 }
+  },
+  {
+    "id": "011",
+    "image": "images/11.jpg",
+    "company": "Hush Puppies",
+    "item_name": "Casual Loafers",
+    "original_price": 5500,
+    "current_price": 4675,
+    "discount_percentage": 15,
+    "return_period": 7,
+    "delivery_date": "15 Aug 2025",
+    "rating": { "stars": 4.5, "count": 1200 }
+  },
+  {
+    "id": "012",
+    "image": "images/12.jpg",
+    "company": "Servis",
+    "item_name": "Cheetah Joggers",
+    "original_price": 3700,
+    "current_price": 3145,
+    "discount_percentage": 15,
+    "return_period": 12,
+    "delivery_date": "16 Aug 2025",
+    "rating": { "stars": 4.0, "count": 1600 }
+  },
+  {
+    "id": "013",
+    "image": "images/13.jpg",
+    "company": "Borjan",
+    "item_name": "Formal Lace-up ",
+    "original_price": 4800,
+    "current_price": 3840,
+    "discount_percentage": 20,
+    "return_period": 10,
+    "delivery_date": "17 Aug 2025",
+    "rating": { "stars": 4.4, "count": 1300 }
+  },
+  {
+    "id": "014",
+    "image": "images/14.jpg",
+    "company": "Levi's",
+    "item_name": "Canvas Sneakers",
+    "original_price": 4600,
+    "current_price": 3910,
+    "discount_percentage": 15,
+    "return_period": 14,
+    "delivery_date": "18 Aug 2025",
+    "rating": { "stars": 4.2, "count": 900 }
+  },
+  {
+    "id": "015",
+    "image": "images/15.jpg",
+    "company": "Crocs",
+    "item_name": "Classic Clogs",
+    "original_price": 5200,
+    "current_price": 4160,
+    "discount_percentage": 20,
+    "return_period": 10,
+    "delivery_date": "19 Aug 2025",
+    "rating": { "stars": 4.6, "count": 2500 }
+  },
+  {
+    "id": "016",
+    "image": "images/16.jpg",
+    "company": "Timberland",
+    "item_name": "Men's  Boots",
+    "original_price": 11000,
+    "current_price": 9350,
+    "discount_percentage": 15,
+    "return_period": 7,
+    "delivery_date": "20 Aug 2025",
+    "rating": { "stars": 4.8, "count": 2000 }
+  },
+  {
+    "id": "017",
+    "image": "images/17.jpg",
+    "company": "Red Tape",
+    "item_name": "Casual Sneakers",
+    "original_price": 3900,
+    "current_price": 3120,
+    "discount_percentage": 20,
+    "return_period": 12,
+    "delivery_date": "21 Aug 2025",
+    "rating": { "stars": 4.3, "count": 1700 }
+  },
+  {
+    "id": "018",
+    "image": "images/18.jpg",
+    "company": "Clarks",
+    "item_name": "Desert Boots",
+    "original_price": 7200,
+    "current_price": 6120,
+    "discount_percentage": 15,
+    "return_period": 10,
+    "delivery_date": "22 Aug 2025",
+    "rating": { "stars": 4.7, "count": 1400 }
+  },
+  {
+    "id": "019",
+    "image": "images/19.jpg",
+    "company": "Woodland",
+    "item_name": "Trekking Boots",
+    "original_price": 8800,
+    "current_price": 7480,
+    "discount_percentage": 15,
+    "return_period": 10,
+    "delivery_date": "23 Aug 2025",
+    "rating": { "stars": 4.6, "count": 1950 }
+  },
+  {
+    "id": "020",
+    "image": "images/20.jpg",
+    "company": "Dr. Scholl's",
+    "item_name": "Comfort Slip-Ons",
+    "original_price": 4300,
+    "current_price": 3440,
+    "discount_percentage": 20,
+    "return_period": 14,
+    "delivery_date": "24 Aug 2025",
+    "rating": { "stars": 4.4, "count": 1100 }
+  },
+  {
+  "id": "021",
+  "image": "images/21.jpg",
+  "company": "Adidas",
+  "item_name": "Ultraboost 22",
+  "original_price": 8500,
+  "current_price": 7225,
+  "discount_percentage": 15,
+  "return_period": 30,
+  "delivery_date": "07 Aug 2025",
+  "rating": { "stars": 4.8, "count": 4100 }
+}
+      
+   
+     
+      
+    ]
+  ]
+}

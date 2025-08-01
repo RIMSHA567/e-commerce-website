@@ -1,0 +1,25 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.logo {
+  height: 79px;
+  width: 92px;
+}
+
+/* .cart-items{
+  border: 1px solid black;
+  border-radius: 20%;
+} */
+
+
+
+
+
+/* .items-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 200px;
+  justify-content: center;
+} */
